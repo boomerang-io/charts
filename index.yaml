@@ -2,7 +2,7 @@ apiVersion: v1
 entries:
   bmrg-auth-proxy:
   - apiVersion: v2
-    created: "2026-12-28T18:31:06.941682399Z"
+    created: "2026-12-28T18:34:02.84375503Z"
     dependencies:
     - alias: bmrgcommon
       name: bmrg-common
@@ -15,7 +15,7 @@ entries:
       version: '>=10.6.0'
     deprecated: true
     description: Boomerang Auth Reverse Proxy for integrating to authentication providers
-    digest: 0c5e66c8a814b4b506c07f82bbb5fcfb005393fef83b8e6562ceda98deff428a
+    digest: 0aa8c1658318ecd18befad83394af551521d524ec25907eb4103cd6ed6a5d1d6
     home: https://useboomerang.io
     keywords:
     - boomerang
@@ -1328,6 +1328,20 @@ entries:
     version: 2.0.2
   bmrg-common:
   - apiVersion: v2
+    created: "2026-12-28T18:34:04.764206083Z"
+    description: Common helpers for Boomerang charts
+    digest: c825c6ef0de3490e6e865973e733b1d689647d44f69cd8dcce4bc5f01abb0bc2
+    home: https://useboomerang.io
+    keywords:
+    - boomerang
+    - common
+    - helpers
+    name: bmrg-common
+    type: library
+    urls:
+    - https://github.com/boomerang-io/charts/releases/download/bmrg-common-3.0.5/bmrg-common-3.0.5.tgz
+    version: 3.0.5
+  - apiVersion: v2
     created: "2023-02-24T16:18:44.259379608Z"
     description: Common helpers for Boomerang charts
     digest: d6fcc290036d443f61e9672fed393e50a66b5e2bef83215704d1db9b9294d2ff
@@ -1624,7 +1638,7 @@ entries:
   bmrg-flow:
   - apiVersion: v2
     appVersion: 5.0.0-beta.39
-    created: "2026-12-28T18:31:08.952909861Z"
+    created: "2026-12-28T18:34:06.195638069Z"
     dependencies:
     - alias: ch
       name: bmrg-common
@@ -1636,7 +1650,7 @@ entries:
       repository: https://oauth2-proxy.github.io/manifests
       version: 10.7.1
     description: Boomerang Flow
-    digest: 0b406fe181acb0678f73db1ece2c4f0e6a9fecc57d59d81b94d8ee1262b3150d
+    digest: cd0b269963f607dcc2ea7c7e731e334ceda94cd2ade113dc6ba9e931b0260ccc
     home: https://useboomerang.io
     keywords:
     - boomerang
@@ -2822,4 +2836,4 @@ entries:
     urls:
     - https://github.com/boomerang-io/charts/releases/download/bmrg-flow-4.11.1/bmrg-flow-4.11.1.tgz
     version: 4.11.1
-generated: "2026-12-28T18:31:08.945518858Z"
+generated: "2026-12-28T18:34:06.185687192Z"
